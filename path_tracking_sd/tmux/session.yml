@@ -1,0 +1,27 @@
+# do not modify these
+root: ./
+name: simulation
+socket_name: smart
+attach: false
+tmux_options: -f ./tmux.conf
+
+# you can modify these
+startup_window: drone_mission
+
+pre_window: 
+  # - export UAV_NAME=uav_1 #uav_2
+  - export ROS_DOMAIN_ID=48
+  - export ATUIN_FILTER_MODE=session
+  - source /opt/ros/humble/setup.bash 
+  - source /home/x500/security_ws/install/setup.bash 
+
+windows:
+  - launch:
+      layout: tiled
+      panes:
+       - source /home/x500/security_ws/install/setup.bash && ros2 launch path_tracking grasp_only.launch.py
+       - source /home/x500/security_ws/install/setup.bash && zenoh-bridge-ros2dds -e tcp/100.73.147.19:7447 -e tcp/100.90.99.103:7447 -e tcp/100.120.20.12:7447
+       - echo "source /home/x500/security_ws/install/setup.bash && ros2 service call plan std_srvs/srv/Trigger {}"
+       - echo "source /home/x500/security_ws/install/setup.bash && ros2 service call /trigger_fire_detection std_srvs/srv/Trigger {}" 
+
+       

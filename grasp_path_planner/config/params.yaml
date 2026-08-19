@@ -1,0 +1,22 @@
+grasp_path_planner:
+  ros__parameters:
+    # Reference frame for output path
+    frame_id: "map"
+    topic_name: "grasp_path"
+
+    # Start and end positions of the path
+    start_x: 0.0
+    start_y: 0.0
+    end_x: 20.0
+    end_y: 40.0
+
+    # GRASP algorithm parameters
+    budget: 45.0           # total allowed path length
+    max_iter: 300          # number of random restarts
+    cl_restrict: 0.8       # restrict candidate list to % of best reward
+    waypoint_opt: false    # reproject internal waypoints to coverage disks
+    rng_seed: -1           # initial random seed (can be set to -1 for random seed)
+
+
+   # Other
+    mission_height: 5.0 # Z value for flight path

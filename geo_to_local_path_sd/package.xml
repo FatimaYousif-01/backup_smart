@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>geo_to_local_path</name>
+  <version>0.1.0</version>
+  <description>Convert path from KML-based ENU to robot-local frame using robot_localization's fromLL</description>
+
+  <maintainer email="n.rublein@saxion.nl">Your Name</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  
+  <depend>rclcpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>robot_localization</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

@@ -1,0 +1,5 @@
+<library path="polygon_array_display">
+  <class name="PolygonArray" type="kml_ros2_parsing::PolygonArrayDisplay" base_class_type="rviz_common::Display">
+      <description>Custom RViz plugin for visualizing an array of polygons</description>
+  </class>
+</library>

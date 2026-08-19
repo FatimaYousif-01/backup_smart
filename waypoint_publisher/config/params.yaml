@@ -1,0 +1,3 @@
+waypoint_publisher:
+  ros__parameters:
+    reward_decay_interval_sec: 20

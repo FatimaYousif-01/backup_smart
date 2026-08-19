@@ -1,0 +1,55 @@
+path_control:
+  ros__parameters:
+    # General
+    take_off_height: 5.0              # [m] Initial ascent height after takeoff
+    take_off_velocity: 2.5            # [m.s] Speed ith which the drone will take off
+    state_transition_tolerance: 0.9   # [m] Distance to waypoint to consider it reached
+
+    # Pure Pursuit Control
+    ppc_velocity:  1.0                # [m/s] Stay below 2.0!
+    max_acceleration: 2.0             # [m/s^2] This seems to work fine but still needs tuning! 
+
+    # Grasp & Person following integration
+    enable_grasp_patrol: true
+    enable_person_following: true
+    detection_camera_type: "RGB"    # choose from ["RGB", "THERMAL"]
+
+    # Fire detection
+    simulate_fire_detection: false  # [test] Pretend a fire is detected to exercise FIRE_CENTER without a real detection
+
+    detection_loss:
+      hover_frames_threshold: 250
+
+    control:
+      yaw_kp: 0.5
+      distance_kp: 0.8
+      fire_yaw_kp: 0.5
+
+    setpoint:
+      search:
+        yaw_rate: 0.3
+
+    # RGB and thermal
+    rgb_camera:
+      detection_topic: "/yolo_result"
+      # center_x: 969.99036            # cx and cy from calibration_0.3 exp on RGB camera, optical center
+      # center_y: 532.19128
+      # desired_target_size: 150.0      # TODO: Currently not used; uses min & max values below! 435 px for drone dome ------------- 292 px calibrated at CTT on 17.04
+      # desired_target_size_min: 120.0      # need to change realtime------------
+      # desired_target_size_max: 130.0       # also this-----------
+      
+      center_x: 640.0           # cx and cy from calibration_0.3 exp on RGB camera, optical center
+      center_y: 320.0
+      desired_target_size: 150.0      # TODO: Currently not used; uses min & max values below! 435 px for drone dome ------------- 292 px calibrated at CTT on 17.04
+      desired_target_size_min: 20.0      # need to change realtime------------
+      desired_target_size_max: 30.0       # also this-----------
+
+
+
+    thermal_camera:
+      detection_topic: "/yolo/bbox_info"
+      center_x: 325.901704
+      center_y: 258.301975           
+      desired_target_size: 200.0     # ------------- TODO for FLIR camera
+
+    

@@ -1,0 +1,5 @@
+polygon_parser:
+  ros__parameters:
+    kml_file: "zurich.kml"          # Name of the kml file
+    kml_dir: ""                              # optional; if empty -> use package resources/
+    waypoint_params_file: "waypoint_params.yaml"  # Name of the waypoint yaml

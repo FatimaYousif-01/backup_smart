@@ -1,0 +1,60 @@
+navsat_transform_node:
+  ros__parameters:
+    frequency: 5.0
+    delay: 0.2                          # So we can look up the base_link -> gps transform
+
+    magnetic_declination_radians: 0.0   # For your location, see https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml
+    yaw_offset: 0.0
+    zero_altitude: false
+    # broadcast_utm_transform: true                 # If True, broadcast world_frame->utm
+    # broadcast_utm_transform_as_parent_frame: true # If True, broadcast utm->world_frame. Requires broadcast_utm_transform to be true.
+    broadcast_cartesian_transform: false
+    publish_filtered_gps: false                    # If true, all received odometry data is converted back to a lat/lon and published as a NavSatFix message as /gps/filtered. -> When does it make sense to publish this ...?
+                   
+    use_odometry_yaw: true               # SensorCombined does not give orientation, only acceleration and velocity. Instead we use, we simply use VehicleOdometry which provides orientation in a earth referenced frame (NED)
+    use_local_cartesian: false             # Uses ENU instead of UTM transform for /fromLL
+
+    wait_for_datum: false                 # False: Use GPS fix as datum. True: Use datum below. 
+    datum: [55.944904, -3.186693, 0.0]    # Latitude and longitude in decimal degrees, and heading in radians. Assumes ENU standard, a 0 heading corresponds to east.
+
+local_ekf_node:
+  ros__parameters:
+    sensor_timeout: 0.2
+    transform_time_offset: 0.0
+    transform_timeout: 0.0
+    print_diagnostics: false
+    debug: false
+
+    frequency: 30.0 
+    publish_tf: true
+
+    # This should be false ...
+    two_d_mode: true
+
+    world_frame: odom
+    base_link_frame: base_link
+    odom_frame: odom
+    map_frame: map
+
+    # Robot odometry
+    odom0: /px4_navsat_bridge/odometry  # /fmu/out/vehicle_odometry
+    odom0_config: [false, false, false,
+                  true, true, true,
+                  true,  true,  true,
+                  false, false, true,
+                  false, false, false]
+    odom0_queue_size: 10
+    odom0_differential: false
+    odom0_relative: false
+
+    # IMU config
+    imu0: /px4_navsat_bridge/imu # PX4 IMU as a std IMU msg; only provides angular velocity and linear accelerations
+    imu0_config: [false, false, false,
+                  false, false, false,
+                  false, false, false,
+                  true,  true,  true,
+                  true,  true,  true] 
+    imu0_differential: false
+    imu0_relative: false
+    imu0_queue_size: 10
+    imu0_remove_gravitational_acceleration: true

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Multiple nogo zones</name>
+	<gx:CascadingStyle kml:id="__managed_style_169C00B7FF33E3910D68">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>402f2fd3</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_079A68405833E3910D68">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_169C00B7FF33E3910D68</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_234834ADE533E3910D68</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0909AC6DC933E38F0DFA">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_234834ADE533E3910D68">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>402f2fd3</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1A92ADA21633E38F0DF9">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0D1D61B7FF33E38F0DF9">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1A92ADA21633E38F0DF9</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0909AC6DC933E38F0DFA</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="02B7A16F7433E38F0DF9">
+		<name>aoi_polygon</name>
+		<LookAt>
+			<longitude>6.875998130582701</longitude>
+			<latitude>52.21858719985827</latitude>
+			<altitude>33.19767935599258</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>549.3652409721835</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D1D61B7FF33E38F0DF9</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						6.876883703703056,52.21767823566744,0 6.877001273971278,52.21805236687652,0 6.876968980371243,52.21822514581027,0 6.877065029512803,52.21852606352603,0 6.877179326315166,52.21875636081669,0 6.876941524244851,52.21887852921265,0 6.876819157787604,52.21900792924213,0 6.876638371093029,52.21919082258769,0 6.876725878389777,52.21947185073087,0 6.876867362474846,52.2196991593505,0 6.875691458260745,52.21950545843769,0 6.875561078046379,52.21938576886834,0 6.874969296888063,52.21922926163705,0 6.874961594686786,52.2190999210203,0 6.875165350174268,52.21901510554374,0 6.875184605334494,52.21886696134178,0 6.874977310788585,52.21867418770047,0 6.874765847987197,52.21885295611039,0 6.874520633155576,52.2184884422989,0 6.874663090466284,52.21825109321188,0 6.875027878148905,52.21803740391932,0 6.875216005290509,52.21798822732115,0 6.876396830144986,52.21770172600514,0 6.876665172385755,52.21766181400116,0 6.876883703703056,52.21767823566744,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0E9A682C6C33E390AA4A">
+		<name>nogo_polygon_1</name>
+		<LookAt>
+			<longitude>6.876104962073755</longitude>
+			<latitude>52.21843557034198</latitude>
+			<altitude>33.0606858646609</altitude>
+			<heading>1.483142279893169</heading>
+			<tilt>3.108236894415158</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>300.0737501175172</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_079A68405833E3910D68</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						6.877138077370306,52.21874457426642,0 6.876772249730205,52.21898749175025,0 6.876708629480957,52.21907336928115,0 6.876556587666238,52.21885701056765,0 6.876737540544699,52.21854868259359,0 6.876357160816644,52.21845524934513,0 6.876508029866477,52.21831948203889,0 6.8767171197807,52.21828671201253,0 6.87691564480394,52.21820269122863,0 6.876948865462785,52.21822383241628,0 6.877138077370306,52.21874457426642,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="06E62E278333E3918C8A">
+		<name>nogo_polygon_2</name>
+		<LookAt>
+			<longitude>6.875675059773916</longitude>
+			<latitude>52.2187582960078</latitude>
+			<altitude>33.19389252613428</altitude>
+			<heading>6.586022338700666</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>305.1362940800755</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_079A68405833E3910D68</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						6.876063469153994,52.21928371213561,0 6.876249999195148,52.21911411474624,0 6.876488007911403,52.21915912468795,0 6.876524849249583,52.21932291815723,0 6.876346822443846,52.21940223657904,0 6.876063469153994,52.21928371213561,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="06CFBF7BD833E3922A46">
+		<name>nogo_polygon_3</name>
+		<LookAt>
+			<longitude>6.875493948767463</longitude>
+			<latitude>52.21841363504317</latitude>
+			<altitude>33.1976826478794</altitude>
+			<heading>7.791055725954038</heading>
+			<tilt>12.49757554041819</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>325.5125560708257</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_079A68405833E3910D68</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						6.875476972557186,52.21809708824485,0 6.875543731997902,52.21801514053845,0 6.875638311655788,52.21793972271482,0 6.875783269313624,52.21795170559151,0 6.875770655611102,52.21804916339178,0 6.875824743578207,52.21811473206424,0 6.875797956918577,52.21814584328805,0 6.875715262121447,52.21816942128685,0 6.875577735316143,52.2181586468104,0 6.875476972557186,52.21809708824485,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0C53A6777B33E3932D6C">
+		<name>nogo_polygon_4</name>
+		<LookAt>
+			<longitude>6.875876173060041</longitude>
+			<latitude>52.21807262565365</latitude>
+			<altitude>33.50471820505641</altitude>
+			<heading>2.94872607059512</heading>
+			<tilt>13.84424415566027</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>157.3415968057816</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_079A68405833E3910D68</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						6.876150743758558,52.21781596418666,0 6.876252929564814,52.21783265334723,0 6.876256448448799,52.21790824900162,0 6.876175745877373,52.21793073257181,0 6.876108204938191,52.21790466276358,0 6.876082247217738,52.21786042041951,0 6.876150743758558,52.21781596418666,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0F119470BF33E393EDF7">
+		<name>nogo_polygon_5</name>
+		<LookAt>
+			<longitude>6.875870666120876</longitude>
+			<latitude>52.21805218644975</latitude>
+			<altitude>33.5053718956909</altitude>
+			<heading>7.245905181690168</heading>
+			<tilt>8.485353388495243</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>159.7160607385922</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_079A68405833E3910D68</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						6.875198702073191,52.21824925880562,0 6.875292792043965,52.21826276657847,0 6.875285273421062,52.21833098995169,0 6.875216851546535,52.21835903090358,0 6.875140063198176,52.21834705490499,0 6.875117158600476,52.21830065557449,0 6.875198702073191,52.21824925880562,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+</Document>
+</kml>

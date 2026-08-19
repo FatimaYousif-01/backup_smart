@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document id="1OH15VINk0Gg2tvyNGFqDhIRnAAQoQVXJ">
+	<name>robor_test_ctt</name>
+	<gx:CascadingStyle kml:id="__managed_style_24FA605C713BFAE0A020">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle></LabelStyle>
+			<LineStyle><color>ff2dc0fb</color><width>6</width></LineStyle>
+			<PolyStyle><color>40ffffff</color></PolyStyle>
+			<BalloonStyle></BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_189107EA7E3BFAE0A020">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle></LabelStyle>
+			<LineStyle><color>ff2dc0fb</color><width>4</width></LineStyle>
+			<PolyStyle><color>40ffffff</color></PolyStyle>
+			<BalloonStyle></BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_03FFEE7BCC3BFAE0A020">
+		<Pair><key>normal</key><styleUrl>#__managed_style_189107EA7E3BFAE0A020</styleUrl></Pair>
+		<Pair><key>highlight</key><styleUrl>#__managed_style_24FA605C713BFAE0A020</styleUrl></Pair>
+	</StyleMap>
+	<Placemark id="01044B367B3924708546">
+		<name>aoi_field</name>
+		<LookAt>
+			<longitude>8.546163800000000</longitude>
+			<latitude>47.397970899999997</latitude>
+			<altitude>16.89632912482889</altitude>
+			<heading>0</heading><tilt>0</tilt>
+			<gx:fovy>35.00000000000001</gx:fovy>
+			<range>76.721098744747</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03FFEE7BCC3BFAE0A020</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						8.546222053038553,47.398129762365009,0 8.546061577960067,47.398053162999467,0 8.546227729649953,47.397928880597078,0 8.546384376963376,47.398007511735159,0 8.546222053038553,47.398129762365009,0
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0A073349E23BFB2ADA8C">
+		<name>wp_01</name>
+		<LookAt>
+			<longitude>8.546276646737036</longitude>
+			<latitude>47.398114485274867</latitude>
+			<altitude>17.06775240951635</altitude>
+			<heading>2.266691413167828</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>143.5371924590982</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03FFEE7BCC3BFAE0A020</styleUrl>
+		<Point>
+			<coordinates>8.546210747315396,47.398089422939002,17.08168121306363</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04B053CCD03BFB2B1C0F">
+		<name>wp_02</name>
+		<LookAt>
+			<longitude>8.546276646737036</longitude>
+			<latitude>47.398114485274867</latitude>
+			<altitude>17.06775240951635</altitude>
+			<heading>2.266691413167828</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>143.5371924590982</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03FFEE7BCC3BFAE0A020</styleUrl>
+		<Point>
+			<coordinates>8.546221032771182,47.398021037166423,17.00504928209721</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="053A9488DE3BFB2B4721">
+		<name>wp_03</name>
+		<LookAt>
+			<longitude>8.546276646737036</longitude>
+			<latitude>47.398114485274867</latitude>
+			<altitude>17.06775240951635</altitude>
+			<heading>2.266691413167828</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>143.5371924590982</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03FFEE7BCC3BFAE0A020</styleUrl>
+		<Point>
+			<coordinates>8.546227071066927,47.397949293479343,16.83906509415795</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0423D122033BFB2B69F0">
+		<name>wp_04</name>
+		<LookAt>
+			<longitude>8.546252376937005</longitude>
+			<latitude>47.398080670376181</latitude>
+			<altitude>17.02954470000183</altitude>
+			<heading>2.266691413167667</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>102.7667985484914</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03FFEE7BCC3BFAE0A020</styleUrl>
+		<Point>
+			<coordinates>8.546090049013044,47.398046720701579,17.02881759477406</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CB38DD1383BFB2B8E16">
+		<name>wp_05</name>
+		<LookAt>
+			<longitude>8.546252376937005</longitude>
+			<latitude>47.398080670376181</latitude>
+			<altitude>17.02954470000183</altitude>
+			<heading>2.266691413167667</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>102.7667985484914</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03FFEE7BCC3BFAE0A020</styleUrl>
+		<Point>
+			<coordinates>8.546342527757854,47.398005904335072,16.97223735138228</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08213CB67B3BFB2BC9B8">
+		<name>wp_06</name>
+		<LookAt>
+			<longitude>8.546252376937005</longitude>
+			<latitude>47.398080670376181</latitude>
+			<altitude>17.02954470000183</altitude>
+			<heading>2.266691413167667</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>102.7667985484914</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03FFEE7BCC3BFAE0A020</styleUrl>
+		<Point>
+			<coordinates>8.546158793499927,47.397998592309698,16.95636302857605</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B21BE08AC3BFB2BF667">
+		<name>wp_07</name>
+		<LookAt>
+			<longitude>8.546252376937005</longitude>
+			<latitude>47.398080670376181</latitude>
+			<altitude>17.02954470000183</altitude>
+			<heading>2.266691413167667</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>102.7667985484914</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03FFEE7BCC3BFAE0A020</styleUrl>
+		<Point>
+			<coordinates>8.546283701017016,47.397986134604771,16.92935299250828</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00967C39363BFB2C2409">
+		<name>wp_08</name>
+		<LookAt>
+			<longitude>8.546252376937005</longitude>
+			<latitude>47.398080670376181</latitude>
+			<altitude>17.02954470000183</altitude>
+			<heading>2.266691413167667</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>102.7667985484914</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03FFEE7BCC3BFAE0A020</styleUrl>
+		<Point>
+			<coordinates>8.546280483288292,47.398055613063036,17.02881910420391</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09D8BEA1113BFB2C4083">
+		<name>wp_09</name>
+		<LookAt>
+			<longitude>8.546252376937005</longitude>
+			<latitude>47.398080670376181</latitude>
+			<altitude>17.02954470000183</altitude>
+			<heading>2.266691413167667</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>102.7667985484914</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03FFEE7BCC3BFAE0A020</styleUrl>
+		<Point>
+			<coordinates>8.546157992545183,47.398073273850770,17.0994160941753</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>
