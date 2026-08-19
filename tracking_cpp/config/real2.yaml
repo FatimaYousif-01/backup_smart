@@ -1,0 +1,56 @@
+follow_target:
+  ros__parameters:
+
+    # Subscriber settings
+    subscribers:
+      detection_topic: "/yolo_result"
+      qos_depth: 10
+
+    # # Timer settings
+    timer:
+      check_interval_ms: 100
+
+    # Flight parameters
+    flight:
+      takeoff_altitude: 4.0
+
+    # Detection loss handling
+    detection_loss:
+      hover_frames_threshold: 100
+
+    # Control gains
+    control:
+      yaw_kp: 0.5           # 0.5
+      distance_kp: 1.7      # 1.5 px based and 0.3 for meter based
+      height_kp: -1.5       # -1.5
+
+      # gimbal_yaw_kp: 0.8        # pixel error → gimbal yaw command (rad)
+      # gimbal_pitch_kp: 0.6      # pixel error → gimbal pitch command (rad)
+      # drone_lateral_kp: 1.0     # gimbal yaw cmd (rad) → lateral velocity (m/s)
+      # drone_vertical_kp: 0.5    # gimbal pitch cmd (rad) → altitude correction (m)
+
+    # gimbal:
+    #   pitch_limit: 0.785      # ±45 deg in radians
+    #   yaw_limit: 1.571        # ±90 deg in radians
+    #   search_yaw_limit: 1.047 # ±60 deg sweep during search
+    #   search_yaw_step: 0.02   # radians per 100ms tick
+
+    # Camera/Image parameters
+    camera:
+      center_x: 960.0
+      center_y: 540.0
+      desired_target_size: 100.0    #  220  and 900 
+
+    # Setpoint parameters
+    setpoint:
+      hover:
+        velocity_x: 0.0
+        velocity_y: 0.0
+        velocity_z: 0.0
+        yaw_rate: 0.0
+
+      search:
+        velocity_x: 0.0
+        velocity_y: 0.0
+        velocity_z: 0.0
+        yaw_rate: 0.3
