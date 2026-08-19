@@ -1,0 +1,312 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<sdf version="1.9">
+  <world name="aruco">
+    <physics type="ode">
+      <max_step_size>0.004</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+      <real_time_update_rate>250</real_time_update_rate>
+    </physics>
+    <gravity>0 0 -9.8</gravity>
+    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <atmosphere type="adiabatic"/>
+    <scene>
+      <grid>false</grid>
+      <ambient>0.4 0.4 0.4 1</ambient>
+      <background>0.7 0.7 0.7 1</background>
+      <shadows>true</shadows>
+    </scene>
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>1 1</size>
+            </plane>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0.8 1</ambient>
+            <diffuse>0.8 0.8 0.8 1</diffuse>
+            <specular>0.8 0.8 0.8 1</specular>
+          </material>
+        </visual>
+        <pose>0 0 0 0 -0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <pose>0 0 0 0 -0 0</pose>
+      <self_collide>false</self_collide>
+    </model>
+    <light name="sunUTC" type="directional">
+      <pose>0 0 500 0 -0 0</pose>
+      <cast_shadows>true</cast_shadows>
+      <intensity>1</intensity>
+      <direction>0.001 0.625 -0.78</direction>
+      <diffuse>0.904 0.904 0.904 1</diffuse>
+      <specular>0.271 0.271 0.271 1</specular>
+      <attenuation>
+        <range>2000</range>
+        <linear>0</linear>
+        <constant>1</constant>
+        <quadratic>0</quadratic>
+      </attenuation>
+      <spot>
+        <inner_angle>0</inner_angle>
+        <outer_angle>0</outer_angle>
+        <falloff>0</falloff>
+      </spot>
+    </light>
+    <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <world_frame_orientation>ENU</world_frame_orientation>
+      <latitude_deg>47.397971057728974</latitude_deg>
+      <longitude_deg> 8.546163739800146</longitude_deg>
+      <elevation>0</elevation>
+    </spherical_coordinates>
+
+    <include>
+      <uri>model://arucotag</uri>
+      <pose>-10 -10 0.001 0 0 0</pose>
+    </include>
+
+
+
+
+
+      <actor name="actor_walking1">
+  <skin>
+    <filename>https://fuel.gazebosim.org/1.0/Mingfei/models/actor/tip/files/meshes/walk.dae</filename>
+    <scale>1.0</scale>
+  </skin>
+
+  <animation name="walk">
+    <filename>https://fuel.gazebosim.org/1.0/Mingfei/models/actor/tip/files/meshes/walk.dae</filename>
+    <interpolate_x>true</interpolate_x>
+  </animation>
+
+  <script>
+    <loop>true</loop>
+    <delay_start>0.0</delay_start>
+    <auto_start>true</auto_start>
+
+    <trajectory id="0" type="walk" tension="1.0">
+
+      <!-- ===== HIDDEN for first 10 minutes (600 seconds) ===== -->
+      <waypoint>
+        <time>0</time>
+        <pose>-15 0 -100 0 0 0</pose>
+      </waypoint>
+
+      <waypoint>
+        <!-- <time>599</time> -->
+        <time>199</time>
+        <pose>-15 0 -100 0 0 0</pose>
+      </waypoint>
+
+      <!-- ===== APPEAR at t=600s and begin trajectory ===== -->
+      <waypoint>
+        <time>200</time>
+        <pose>-15 0 1 0 0 0</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>230</time>
+        <pose>10 0 1 0 0 0</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>231</time>
+        <pose>10 0 1 0 0 1.37</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>240.5</time>
+        <pose>8 10 1 0 0 3.46</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>250</time>
+        <pose>2 8 1 0 0 3.46</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>251</time>
+        <pose>2 8 1 0 0 0.896</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>266</time>
+        <pose>10 18 1 0 0 0.896</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>267</time>
+        <pose>10 18 1 0 0 3.682</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>280</time>
+        <pose>5 15 1 0 0 3.682</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>281</time>
+        <pose>5 15 1 0 0 -0.611</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>292</time>
+        <pose>15 8 1 0 0 -0.611</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>293</time>
+        <pose>15 8 1 0 0 -2.88</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>320</time>
+        <pose>-15 0 1 0 0 -2.88</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>321</time>
+        <pose>-15 0 1 0 0 0</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>345</time>
+        <pose>5 0 1 0 0 0</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>346</time>
+        <pose>5 0 1 0 0 2.1</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>360</time>
+        <pose>8 10 1 0 0 2.1</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>361</time>
+        <pose>8 10 1 0 0 3.46</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>370</time>
+        <pose>2 8 1 0 0 3.46</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>371</time>
+        <pose>2 8 1 0 0 0.896</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>387</time>
+        <pose>10 18 1 0 0 0.896</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>387.5</time>
+        <pose>10 18 1 0 0 0</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>390</time>
+        <pose>11 18 1 0 0 0</pose>
+      </waypoint>
+
+      <!-- ===== DISAPPEAR (original disappear block, now offset by 600s) ===== -->
+      <waypoint>
+        <time>391</time>
+        <pose>11 18 -100 0 0 0</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>441</time>
+        <pose>11 18 -100 0 0 0</pose>
+      </waypoint>
+
+      <!-- ===== REAPPEAR ===== -->
+      <waypoint>
+        <time>442</time>
+        <pose>11 18 1 0 0 -0.844</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>452</time>
+        <pose>20 10 1 0 0 -0.844</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>452.5</time>
+        <pose>20 10 1 0 0 -2.159</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>467</time>
+        <pose>10 -5 1 0 0 -2.159</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>467.5</time>
+        <pose>10 -5 1 0 0 -2.944</pose>
+      </waypoint>
+
+      <waypoint>
+        <time>487</time>
+        <pose>-15 0 1 0 0 -2.944</pose>
+      </waypoint>
+
+    </trajectory>
+  </script>
+</actor>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </world>
+</sdf>
